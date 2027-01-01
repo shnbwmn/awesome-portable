@@ -68,6 +68,7 @@ _See also:_ [**Awesome Portable Games**](https://github.com/shnbwmn/awesome-port
 * [**MiTeC**](http://www.mitec.cz/index.html) / [*tpfc*](https://www.portablefreeware.com/forums/viewtopic.php?p=81174)
 * [**NirSoft**](http://www.nirsoft.net/) | [**NirLauncher**](http://launcher.nirsoft.net/) | [**Panel**](http://www.nirsoft.net/panel/) / [*tpfc*](https://www.portablefreeware.com/forums/viewtopic.php?f=4&t=10706), [*paf*](http://portableapps.com/node/21347)
 * [**NTCore**](http://www.ntcore.com/index.php)
+* [**Simple.**](https://github.com/Luciogit26) / open-source collection of lightweight, offline, ad-free portable tools (*Simple is beautiful*)
 * [**SoftwareOK**](http://www.softwareok.com/) / *Nenad Hrg*
 * [**SysInternals**](https://technet.microsoft.com/en-us/sysinternals/bb545027.aspx) | [**Suite**](https://technet.microsoft.com/en-us/sysinternals/bb842062) | [**Live**](https://live.sysinternals.com/)
 
@@ -517,6 +518,7 @@ _See also:_ [**Awesome Portable Games**](https://github.com/shnbwmn/awesome-port
 * [**TagScanner**](http://www.xdlab.ru/en/) / [*tpfc*](https://www.portablefreeware.com/index.php?id=1427)
 
 ### Video Conversion
+* [**SimpleAvc**](https://github.com/Luciogit26/SimpleAvc) / 33 KB portable Windows video converter to universal MP4 (AVC/H.264 + AAC + 2-Pass VBR target size); requires `ffmpeg.exe`
 * [TEncoder] [link to Audio Conversion]
 * [Video2Video]
 
